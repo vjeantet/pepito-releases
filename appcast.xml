@@ -3,13 +3,13 @@
   <channel>
     <title>pepito</title>
     <item>
-      <title>Version 26.77</title>
-      <sparkle:version>26.77</sparkle:version>
-      <sparkle:shortVersionString>26.77</sparkle:shortVersionString>
+      <title>Version 26.78</title>
+      <sparkle:version>26.78</sparkle:version>
+      <sparkle:shortVersionString>26.78</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/vjeantet/pepito-releases/releases/download/v26.77/pepito.dmg"
-                 sparkle:edSignature="Nq10HLGd7HCyJlp8hJWASCPGALx080dH6ePjOrc72Qteh872emBczJqw6YttVH5RnN90oL4HtGlr1GIJaIiSAQ=="
-                 length="14035770"
+      <enclosure url="https://github.com/vjeantet/pepito-releases/releases/download/v26.78/pepito.dmg"
+                 sparkle:edSignature="3tFGgWSq1dEoG9Zh3L+h5e+fkly4huYZ8HPj7KwhpDQnmrvgmZ2r+xINGhRB51xJkkeAtwA79i4poeQWoh4RDg=="
+                 length="14499260"
                  type="application/octet-stream"/>
     </item>
   </channel>
